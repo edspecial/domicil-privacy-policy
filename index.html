@@ -32,7 +32,7 @@
   <header>
     <div class="eyebrow">Domicil · Household management for iPhone</div>
     <h1>Privacy Policy</h1>
-    <p>How Domicil handles household information, in plain language. Household records sync through Apple iCloud and CloudKit. The developer does not operate a server that stores your household records.</p>
+    <p>How Domicil handles household information, in plain language. Household records sync through Apple iCloud and CloudKit. Domicil reports the data types it stores through CloudKit in its App Store privacy details; the developer does not operate a separate server that stores or accesses your household records.</p>
     <p class="date"><strong>Effective:</strong> December 2, 2026 · <strong>Last updated:</strong> December 2, 2026</p>
     <div class="summary">
       <div><strong>iCloud storage</strong>Household records are stored and synced with Apple CloudKit.</div>
@@ -58,10 +58,11 @@
         <tr><td>Pets</td><td>Pet names, birthdays, care notes, medication instructions, and veterinary reminders.</td></tr>
         <tr><td>Vehicles</td><td>Vehicle descriptions and maintenance, registration, inspection, and service reminders. VINs are stored locally on your device.</td></tr>
         <tr><td>Clothing and deliveries</td><td>Laundry or dry-cleaning details, vendor contact information, tracking numbers, pickup dates, and status.</td></tr>
-        <tr><td>Team information</td><td>Names, roles, and optional phone numbers for household helpers and care team members. The helper roster is stored locally in the device Keychain.</td></tr>
+        <tr><td>Team information</td><td>Names, roles, and optional phone numbers for household helpers and care team members. The roster is protected in the device Keychain and is also included in CloudKit household records so the household team can use shared workspace features.</td></tr>
       </tbody>
     </table>
     <p>CloudKit stores household records in the iCloud account and database associated with the household owner. When you accept a household share, the information in that share is available through your iCloud account. Vehicle VINs are stored in the device Keychain and are not included in shared CloudKit household records. Avoid entering information you do not want stored in iCloud or shared with invited household members.</p>
+    <p><strong>App Store privacy details:</strong> Domicil reports Name, Phone Number, Health, and Other User Content. These data types are used for app functionality, linked to the user’s identity through the household and iCloud account, and not used for tracking. This disclosure reflects household information that Domicil transmits to and stores with CloudKit for sync and sharing. It does not mean the developer operates a separate server or can access a user’s private iCloud database.</p>
   </section>
 
   <section>
@@ -82,8 +83,8 @@
   </section>
 
   <section>
-    <h2>5. Data we do not collect</h2>
-    <p>The developer does not operate a server that collects or stores your Domicil household records, account credentials, contact list, photos, or device location. Domicil does not access your device’s contact list or precise location. Domicil does not include advertising or third-party analytics SDKs, does not track you across other companies’ apps or websites, and does not sell personal information.</p>
+    <h2>5. What Domicil does not do</h2>
+    <p>The developer does not operate a separate server that stores or provides access to your Domicil household records. Domicil does not receive your Apple Account credentials, access your device’s contact list or precise location, include advertising or third-party analytics SDKs, track you across other companies’ apps or websites, or sell personal information.</p>
     <p>Apple may provide aggregated app usage or crash information if you choose to share analytics with developers in your device settings. This is governed by Apple’s settings and policies.</p>
   </section>
 
@@ -95,7 +96,7 @@
   <section>
     <h2>7. Your controls and deletion</h2>
     <p>You can edit or remove household records in Domicil and manage household sharing in the app. Deleting Domicil removes its local app data; it does not by itself delete information already stored in iCloud or synced to other household members’ devices. You can manage Domicil’s iCloud storage through your Apple Account’s iCloud settings. Apple controls the available iCloud deletion and recovery options.</p>
-    <p>The developer does not hold a separate copy of household records and cannot recover or delete them on your behalf. Vehicle VINs and the helper roster are stored in the device Keychain and are not synced to iCloud household shares. You can remove saved VINs and helper profiles in the app.</p>
+    <p>The developer does not hold a separate copy of household records and cannot recover or delete them on your behalf. Vehicle VINs stay in the device Keychain and are not synced to iCloud household shares. Helper profiles are protected in the device Keychain and are also included in CloudKit household records for shared workspace features. You can remove saved VINs and helper profiles in the app.</p>
   </section>
 
   <section>
